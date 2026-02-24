@@ -4,7 +4,11 @@ Developed an interactive Retail Sales Dashboard in Microsoft Excel to analyze sa
 #### 🔹 Tools & Technologies Used
 
 Microsoft Excel – Data analysis and dashboard creation
+
 Pivot Tables – Data summarization and aggregation
+
 Excel Formulas – SUM, IF, XLOOKUP, Index-Match
+
 Charts – Line chart, Bar chart, Column chart,Pie chart
+
 Slicers – Interactive filtering
